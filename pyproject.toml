@@ -1,5 +1,5 @@
 [project]
-name = "eraser-io-mcp-server"
+name = "iflow-mcp_buck-0x-eraser-io-mcp-server"
 version = "1.0.0"
 description = "MCP server for rendering diagrams using Eraser API"
 readme = "README.md"
@@ -12,6 +12,9 @@ dependencies = [
     "uvicorn>=0.30.0",
     "starlette>=0.40.0",
 ]
+
+[project.scripts]
+eraser-mcp = "main:main"
 
 [tool.setuptools]
 py-modules = ["main", "server", "render_eraser_diagram"]

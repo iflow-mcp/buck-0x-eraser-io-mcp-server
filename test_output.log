@@ -1,0 +1,31 @@
+2026-02-11 00:46:33,571 - INFO - 🚀 启动MCP服务器: /app/auto-mcp-upload/.venv/bin/python3 /app/auto-mcp-upload/.venv/bin/eraser-mcp
+2026-02-11 00:46:48,583 - INFO - ✅ MCP服务器启动成功
+2026-02-11 00:46:48,583 - INFO - 📤 发送请求: initialize
+2026-02-11 00:46:48,585 - INFO - 📥 收到响应: 1
+2026-02-11 00:46:48,585 - INFO - ✅ 初始化成功
+2026-02-11 00:46:48,585 - INFO - 📤 发送请求: tools/list
+2026-02-11 00:46:48,591 - INFO - 📥 收到响应: 2
+2026-02-11 00:46:48,591 - INFO - 🛠️  成功获取到 1 个工具:
+2026-02-11 00:46:48,592 - INFO -    1. render_diagram
+2026-02-11 00:46:48,592 - INFO -       描述: 
+    Render a diagram using the Eraser.io API.
+
+    Args:
+        diagram_type (str): Type of diagram (e.g., 'sequence-diagram', 'cloud-architecture-diagram')
+        code (str): Diagram code in Eraser.io syntax (with proper line breaks and escaping)
+        return_file (bool): Whether to return the file content (defaults to False)
+        background (bool): Whether to include background (defaults to True)
+        theme (str): Theme to use - "light" or "dark" (defaults to "light")
+        scale (str): Scale factor for the diagram - "1", "2", or "3" (defaults to "1")
+
+    Returns:
+        dict: Response containing success status, image data/URL, and message
+    
+2026-02-11 00:46:48,592 - INFO -       参数: ['diagram_type', 'code', 'return_file', 'background', 'theme', 'scale']
+2026-02-11 00:46:48,592 - INFO - 
+2026-02-11 00:46:48,592 - INFO - 🎉 所有测试通过！
+2026-02-11 00:46:48,597 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools
